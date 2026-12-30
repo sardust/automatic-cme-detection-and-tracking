@@ -1,6 +1,6 @@
 # Automatic CME Detection and Geometric Analysis
 
-[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 This repository provides post-training inference and downstream analysis code for coronal mass ejection (CME) region extraction and geometric measurement from coronagraph images. The full MAE pretraining pipeline is not included.
 
@@ -235,6 +235,6 @@ checkpoints/checkpoint.pth
 
 ## License
 
-This repository is released under the [MITNC-1.1 License](LICENSE).
+This repository is released under the [MITNC-1.0 License](LICENSE).
 
 Some components are based on third-party open-source implementations. Please refer to the corresponding source files and retain their original notices where applicable.
